@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+:root {
+
+  /* =========================
+     COLORS
+  ========================== */
+
+  --primary-purple: #4E1F6E;
+  --dark-purple: #35154B;
+  --card-purple: #612985;
+
+  --text-white: #FFFFFF;
+  --text-secondary: #E5DCEF;
+  --text-muted: #C4B5CE;
+
+  --accent-purple: #D9A7FF;
+
+  --border-light: rgba(255, 255, 255, 0.15);
+
+
+  /* =========================
+     LAYOUT
+  ========================== */
+
+  --container-width: 1200px;
+
+  --section-padding: 80px;
+
+
+  /* =========================
+     BORDER RADIUS
+  ========================== */
+
+  --radius-small: 8px;
+  --radius-medium: 14px;
+  --radius-large: 20px;
+
+
+  /* =========================
+     TRANSITIONS
+  ========================== */
+
+  --transition-fast: 0.2s ease;
+  --transition: 0.3s ease;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--primary-purple);
+  color: var(--text-white);
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+}
+
+@media (max-width: 767.98px) {
+
+  :root {
+    --section-padding: 65px;
+  }
+
+}
