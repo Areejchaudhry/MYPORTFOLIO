@@ -11,7 +11,7 @@ const demos = [
     technologies: ["Vue.js", "Node.js", "Express.js", "MongoDB"],
     icon: "bi-code-slash",
     action: "View Project",
-    video: "public/Devpaste_demo.mp4",
+    video: "/videos/Devpaste_demo.mp4",
     liveUrl: "https://dev-paste-code-snippeters.vercel.app/"
   },
 
@@ -22,7 +22,7 @@ const demos = [
     technologies: ["Vue.js", "Vite", "OpenAPI", "API Testing"],
     icon: "bi-shield-check",
     action: "View Project",
-    video: "public/Autotest_demo.mp4",
+    video: "/videos/Autotest_demo.mp4",
     liveUrl: "https://auto-test-studio-3hgh.vercel.app/"
   }
 ]
